@@ -8,8 +8,8 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://bahaa-wanas-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahaa-wanas-9797b923a/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bahaawanas85@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BahaaMedhat11)
 
@@ -109,13 +109,12 @@ Kafr El-Sheikh University
 
 - 📧 Email: **bahaawanas85@gmail.com**
 - 💼 LinkedIn: **[Bahaa Wanas](https://www.linkedin.com/in/bahaa-wanas-9797b923a/)**
-<!-- - 🌐 Portfolio: **YOUR_PORTFOLIO_LINK** -->
+- 🌐 Portfolio: **[Bahaa Medhat Wanas](https://www.linkedin.com/in/bahaa-wanas-9797b923a/)** 
 
 ---
 
 <div align="center">
 
-<!-- ### Thanks for visiting my profile ❤️ -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
 
