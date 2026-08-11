@@ -47,13 +47,6 @@ I enjoy transforming designs into clean, scalable user experiences while followi
 - Gained exposure to Docker and AWS deployment workflows
 - Collaborated in a team environment on a complete Car Rental Platform
 
-### Full-Stack Developer
-
-**Alexandria Office**
-
-- Worked as a Full-Stack Developer applying my B.Sc. in Artificial Intelligence and front-end/back-end skills in a professional
-government-sector environment. Details confidential due to institutional policy.
-
 ---
 
 # 🛠️ Tech Stack
