@@ -49,12 +49,10 @@ I enjoy transforming designs into clean, scalable user experiences while followi
 
 ### Full-Stack Developer
 
-**Alexandria Intelligence Office**
+**Alexandria Office**
 
-- Developed responsive interfaces for large-scale internal systems
-- Implemented CRUD operations and data management modules
-- Improved performance and usability of existing applications
-- Collaborated with Laravel-based back-end systems
+- Worked as a Full-Stack Developer applying my B.Sc. in Artificial Intelligence and front-end/back-end skills in a professional
+government-sector environment. Details confidential due to institutional policy.
 
 ---
 
